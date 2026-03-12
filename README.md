@@ -1,16 +1,23 @@
-# untitled1
+# ⏱️ Flutter Timer Provider Challenge
 
-A new Flutter project.
+Bu layihə Flutter-də **State Management (Provider)** məntiqini və asinxron proqramlaşdırmanı (`Timer.periodic`) anlamaq üçün hazırlanmış bir Coding Challenge-dir.
 
-## Getting Started
+## 🚀 Layihənin Məqsədi
+Bu tətbiq vasitəsilə aşağıdakı mövzular təcrübədən keçirilmişdir:
+- **Provider Pattern**: Proqramın vəziyyətini (state) idarə etmək.
+- **ChangeNotifier**: Məlumat dəyişdikdə UI-ın avtomatik yenilənməsi.
+- **Asynchronous Programming**: `dart:async` kitabxanası ilə saniyəölçən məntiqinin qurulması.
+- **Clean Folder Structure**: Kodun `providers` və `views` qovluqlarına bölünməsi.
 
-This project is a starting point for a Flutter application.
+## ✨ Xüsusiyyətlər
+- **Start**: Saniyəölçəni işə salır.
+- **Stop**: Cari saniyəni dondurur.
+- **Reset**: Saniyəni sıfırlayır və taymeri dayandırır.
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ İstifadə Olunan Texnologiyalar
+- **Flutter** (Framework)
+- **Provider** (State Management)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📂 Qovluq Strukturu
+- `lib/providers/`: Taymerin məntiqi (`timer_provider.dart`).
+- `lib/views/`: İstifadəçi interfeysi (`home_page.dart`).
